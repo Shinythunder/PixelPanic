@@ -1,0 +1,7 @@
+DELAY 1000
+GUI x
+DELAY 300
+STRING i
+DELAY 3000
+STRING Stop-Process -Name powershell -Force ; exit
+ENTER
